@@ -109,11 +109,6 @@
     "title": "Research Fellow in Cell and Developmental Biology",
     "url": "https://www.jobs.ac.uk/job/DTN542/research-fellow-in-cell-and-developmental-biology"
   },
-  "14103ce5db1b846d": {
-    "first_seen": "2026-07-28T09:29:03Z",
-    "title": "Research Fellow in Computational Engineering",
-    "url": "https://www.jobs.ac.uk/job/DSK132/research-fellow-in-computational-engineering"
-  },
   "161202c7765757bb": {
     "first_seen": "2026-09-19T11:38:31Z",
     "title": "Senior Research Associate (Part Time, Fixed Term)",
@@ -244,25 +239,20 @@
     "title": "Senior Laboratory Research Scientist (Senior Protein Biochemist)",
     "url": "https://www.jobs.ac.uk/job/DSY166/senior-laboratory-research-scientist-senior-protein-biochemist"
   },
-  "3db92366493ded84": {
-    "first_seen": "2026-07-25T08:53:36Z",
-    "title": "Post-doctoral Research Associate (PDRA) (Fixed-term)",
-    "url": "https://www.jobs.ac.uk/job/DSJ448/post-doctoral-research-associate-pdra-fixed-term"
-  },
   "3e37861687f4174f": {
     "first_seen": "2026-11-18T16:00:21Z",
     "title": "Research Fellow (Lung Health Audio Feature Engineering)",
     "url": "https://www.jobs.ac.uk/job/DTR865/research-fellow-lung-health-audio-feature-engineering"
   },
-  "3e4cd948daf27f0b": {
-    "first_seen": "2026-07-25T08:53:36Z",
-    "title": "AI Research Engineer / Senior AI Research Engineer in Cancer Data Driven Detection",
-    "url": "https://www.jobs.ac.uk/job/DSJ460/ai-research-engineer-senior-ai-research-engineer-in-cancer-data-driven-detection"
-  },
   "3e7b06cb97c11a17": {
     "first_seen": "2026-09-23T12:21:14Z",
     "title": "Postdoctoral Research Assistant in Bottom-up experimental investigation of pathways to hydroxyapatite remineralisation",
     "url": "https://www.jobs.ac.uk/job/DTA356/postdoctoral-research-assistant-in-bottom-up-experimental-investigation-of-pathways-to-hydroxyapatite-remineralisation"
+  },
+  "4049952d73cf5b5f": {
+    "first_seen": "2026-11-30T19:46:17Z",
+    "title": "Research Associate",
+    "url": "https://www.jobs.ac.uk/job/DTS291/research-associate"
   },
   "4387053f4482a3cc": {
     "first_seen": "2026-11-05T14:59:20Z",
@@ -293,16 +283,6 @@
     "first_seen": "2026-11-06T14:39:30Z",
     "title": "ML/AI Research Engineer",
     "url": "https://www.jobs.ac.uk/job/DTO348/ml-ai-research-engineer"
-  },
-  "4d29600761210b55": {
-    "first_seen": "2026-07-28T09:29:03Z",
-    "title": "Postdoctoral Researcher in Big Data for Cardiovascular Population Health",
-    "url": "https://www.jobs.ac.uk/job/DSJ959/postdoctoral-researcher-in-big-data-for-cardiovascular-population-health"
-  },
-  "4e1cf97a95c45440": {
-    "first_seen": "2026-07-28T09:29:03Z",
-    "title": "Postdoctoral Researcher, in Living with Drought: Human-Environment Relationships in Drying European Landscapes (ERC project) – with focus on England",
-    "url": "https://www.jobs.ac.uk/job/DSK023/postdoctoral-researcher-in-living-with-drought-human-environment-relationships-in-drying-european-landscapes-erc-project-with-focus-on-england"
   },
   "50301ba803f0b946": {
     "first_seen": "2026-09-29T13:26:34Z",
@@ -514,6 +494,11 @@
     "title": "Experienced Postdoctoral Researcher – Optical Engineer – DTIF SensABLATE Project.",
     "url": "https://www.jobs.ac.uk/job/DTR527/experienced-postdoctoral-researcher-optical-engineer-dtif-sensablate-project"
   },
+  "9d1fd60754fe2e43": {
+    "first_seen": "2026-11-30T19:46:17Z",
+    "title": "Research Fellow in Geo-Foundation Models",
+    "url": "https://www.jobs.ac.uk/job/DTT803/research-fellow-in-geo-foundation-models"
+  },
   "9d56ccf1295bb6fc": {
     "first_seen": "2026-09-12T11:18:23Z",
     "title": "Research Associate in Bioelectronics and Sensorised Wearables",
@@ -574,11 +559,6 @@
     "title": "Research Associate in Dexterous Manipulation and Robot Learning",
     "url": "https://www.jobs.ac.uk/job/DTE325/research-associate-in-dexterous-manipulation-and-robot-learning"
   },
-  "b243d381086320d9": {
-    "first_seen": "2026-07-25T08:53:36Z",
-    "title": "Senior Research Scientist in Social Cognitive Neuroscience, Psychology, or Data Science",
-    "url": "https://www.jobs.ac.uk/job/DSJ058/senior-research-scientist-in-social-cognitive-neuroscience-psychology-or-data-science"
-  },
   "b47c4ea2a14f1306": {
     "first_seen": "2026-09-24T12:20:53Z",
     "title": "Research Associate in Photocatalytic Enzyme Design",
@@ -634,11 +614,6 @@
     "title": "Research Associate/Senior Research Associate in genome-scale metabolic modelling for red blood cell engineering",
     "url": "https://www.jobs.ac.uk/job/DTF883/research-associate-senior-research-associate-in-genome-scale-metabolic-modelling-for-red-blood-cell-engineering"
   },
-  "c24f30c1850fd5f6": {
-    "first_seen": "2026-07-29T09:30:55Z",
-    "title": "Research Scientist in MRI Physics Modelling",
-    "url": "https://www.jobs.ac.uk/job/DSK379/research-scientist-in-mri-physics-modelling"
-  },
   "c29fd479227b13ac": {
     "first_seen": "2026-08-03T10:30:12Z",
     "title": "Research Assistant / Research Associate – AI Model Optimisation for Edge Devices & NVIDIA Holoscan Sensor Bridge Integration",
@@ -649,11 +624,6 @@
     "title": "Research Fellow in Advanced Semiconductor Device Modelling",
     "url": "https://www.jobs.ac.uk/job/DTE588/research-fellow-in-advanced-semiconductor-device-modelling"
   },
-  "c3a9df9f631a8a72": {
-    "first_seen": "2026-07-28T09:29:03Z",
-    "title": "Research Fellow in Health Sciences",
-    "url": "https://www.jobs.ac.uk/job/DSJ950/research-fellow-in-health-sciences"
-  },
   "c41e98268958f412": {
     "first_seen": "2026-09-22T12:08:20Z",
     "title": "Senior Research Fellow on Agentic AI and Verification",
@@ -663,11 +633,6 @@
     "first_seen": "2026-09-11T11:51:57Z",
     "title": "Postdoctoral Research Associate in Applied Artificial Intelligence for Public Breeding",
     "url": "https://www.jobs.ac.uk/job/DSW920/postdoctoral-research-associate-in-applied-artificial-intelligence-for-public-breeding"
-  },
-  "cb7e5ba7ee4b195d": {
-    "first_seen": "2026-07-29T09:30:55Z",
-    "title": "Postdoctoral Research Associate",
-    "url": "https://www.jobs.ac.uk/job/DSK369/postdoctoral-research-associate"
   },
   "ccce3bf8fa832c5d": {
     "first_seen": "2026-10-22T12:32:50Z",
@@ -699,6 +664,11 @@
     "title": "Research Associate in Developmental Psychology",
     "url": "https://www.jobs.ac.uk/job/DTE644/research-associate-in-developmental-psychology"
   },
+  "d920e67954b13d41": {
+    "first_seen": "2026-11-30T19:46:17Z",
+    "title": "Research Assistant",
+    "url": "https://www.jobs.ac.uk/job/DTU079/research-assistant"
+  },
   "da5add665825d9e3": {
     "first_seen": "2026-11-02T16:37:56Z",
     "title": "Research Fellow (Human-Robot Teaming)",
@@ -718,6 +688,11 @@
     "first_seen": "2026-08-05T09:28:44Z",
     "title": "CEREBRIS Research Associate (Biomechanical Motion Analysis & Machine Vision)",
     "url": "https://www.jobs.ac.uk/job/DSM465/cerebris-research-associate-biomechanical-motion-analysis-and-machine-vision"
+  },
+  "dd2dcb690b500318": {
+    "first_seen": "2026-11-30T19:46:17Z",
+    "title": "Postdoctoral Research Associate in Medical Imaging AI for Brain Metastasis",
+    "url": "https://www.jobs.ac.uk/job/DTU182/postdoctoral-research-associate-in-medical-imaging-ai-for-brain-metastasis"
   },
   "dd9e0407ff770c1a": {
     "first_seen": "2026-11-11T14:45:32Z",
@@ -739,10 +714,10 @@
     "title": "Research Associate in Computer Vision and Environmental Modelling",
     "url": "https://www.jobs.ac.uk/job/DTA188/research-associate-in-computer-vision-and-environmental-modelling"
   },
-  "df988ac43a3301ee": {
-    "first_seen": "2026-07-28T09:29:03Z",
-    "title": "Research Fellow in Quantum Computing",
-    "url": "https://www.jobs.ac.uk/job/DSJ952/research-fellow-in-quantum-computing"
+  "e0b0813605a4ffe8": {
+    "first_seen": "2026-11-30T19:46:17Z",
+    "title": "Research Fellow x 2",
+    "url": "https://www.jobs.ac.uk/job/DTS694/research-fellow-x-2"
   },
   "e2cedd563605c1f6": {
     "first_seen": "2026-10-17T11:13:14Z",
@@ -794,6 +769,11 @@
     "title": "Postdoctoral Research Assistant in Machine Learning",
     "url": "https://www.jobs.ac.uk/job/DSY967/postdoctoral-research-assistant-in-machine-learning"
   },
+  "eb0a8df7df5cadb2": {
+    "first_seen": "2026-11-30T19:46:17Z",
+    "title": "Senior Research Associate in Scene and Video Understanding",
+    "url": "https://www.jobs.ac.uk/job/DTT945/senior-research-associate-in-scene-and-video-understanding"
+  },
   "ed554b0d9b7af984": {
     "first_seen": "2026-09-26T11:52:38Z",
     "title": "Senior Research Fellow",
@@ -839,20 +819,10 @@
     "title": "Research Fellow in Multisensory Design",
     "url": "https://www.jobs.ac.uk/job/DTK548/research-fellow-in-multisensory-design"
   },
-  "f53a5331d2b44f6e": {
-    "first_seen": "2026-07-25T08:53:36Z",
-    "title": "Research Associate in Wearable Electronics and Embedded AI – Grade 7",
-    "url": "https://www.jobs.ac.uk/job/DSJ032/research-associate-in-wearable-electronics-and-embedded-ai-grade-7"
-  },
   "f5440d09f35e977b": {
     "first_seen": "2026-10-23T12:13:31Z",
     "title": "Research Associate / Senior Research Associate / Research Fellow in Security Assurance for Agentic",
     "url": "https://www.jobs.ac.uk/job/DTJ438/research-associate-senior-research-associate-research-fellow-in-security-assurance-for-agentic"
-  },
-  "f62ddce9f2b49486": {
-    "first_seen": "2026-08-01T08:58:43Z",
-    "title": "Research Associate in Composites Processing",
-    "url": "https://www.jobs.ac.uk/job/DSL578/research-associate-in-composites-processing"
   },
   "f673db1e01badf27": {
     "first_seen": "2026-09-24T12:20:53Z",
