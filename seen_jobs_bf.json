@@ -144,11 +144,6 @@
     "title": "Research Fellow (Bioinformatics)",
     "url": "https://www.jobs.ac.uk/job/DSS169/research-fellow-bioinformatics"
   },
-  "10890a2a986f1739": {
-    "first_seen": "2026-08-18T07:26:51Z",
-    "title": "Research Fellow in Explainable Edge Intelligence",
-    "url": "https://www.jobs.ac.uk/job/DSQ207/research-fellow-in-explainable-edge-intelligence"
-  },
   "10e26fc70112f391": {
     "first_seen": "2026-09-08T11:47:57Z",
     "title": "Research Associate in Machine Learning for Astronomical Imaging (Fixed Term)",
@@ -194,6 +189,11 @@
     "title": "Research Associate/Fellow (Fixed term)",
     "url": "https://www.jobs.ac.uk/job/DTH717/research-associate-fellow-fixed-term"
   },
+  "159ae7919e4db243": {
+    "first_seen": "2026-12-16T17:39:15Z",
+    "title": "Research Associate in Numerical Ocean Modelling and Fjord Biogeochemistry",
+    "url": "https://www.jobs.ac.uk/job/DTZ471/research-associate-in-numerical-ocean-modelling-and-fjord-biogeochemistry"
+  },
   "15f98c5f90d8437e": {
     "first_seen": "2026-11-09T16:55:45Z",
     "title": "Postdoctoral Research Scientist in Probabilistic Storylines of Climate Extremes",
@@ -203,6 +203,11 @@
     "first_seen": "2026-11-20T15:48:20Z",
     "title": "Postdoctoral Research Assistant in Engineering Biology",
     "url": "https://www.jobs.ac.uk/job/DTS663/postdoctoral-research-assistant-in-engineering-biology"
+  },
+  "172e8810fa9deb7b": {
+    "first_seen": "2026-12-16T17:39:15Z",
+    "title": "Clinical Research Fellow",
+    "url": "https://www.jobs.ac.uk/job/DTZ391/clinical-research-fellow"
   },
   "17a3a90fffde53f2": {
     "first_seen": "2026-12-03T08:22:09Z",
@@ -609,6 +614,11 @@
     "title": "Postdoctoral Research Assistant in AI",
     "url": "https://www.jobs.ac.uk/job/DSW143/postdoctoral-research-assistant-in-ai"
   },
+  "4b3f72c4f7bf920c": {
+    "first_seen": "2026-12-16T17:39:15Z",
+    "title": "Clinical Research Fellow - Cardiovascular Research",
+    "url": "https://www.jobs.ac.uk/job/DTZ560/clinical-research-fellow-cardiovascular-research"
+  },
   "4b3fe2924ac066e6": {
     "first_seen": "2026-09-22T12:08:46Z",
     "title": "Research Associate: Medical Imaging AI - CAPTURE-PH RAIDA",
@@ -914,6 +924,11 @@
     "title": "UM Postdoctoral Fellow in Faculty of Medicine",
     "url": "https://www.jobs.ac.uk/job/DTU819/um-postdoctoral-fellow-in-faculty-of-medicine"
   },
+  "6c5ee8c5668838f1": {
+    "first_seen": "2026-12-16T17:39:15Z",
+    "title": "Research Associate in Machine Learning & Remote Sensing of Icebergs and Ice Mélange",
+    "url": "https://www.jobs.ac.uk/job/DTZ470/research-associate-in-machine-learning-and-remote-sensing-of-icebergs-and-ice-mlange"
+  },
   "6e73ef9010956ee7": {
     "first_seen": "2026-08-25T07:33:51Z",
     "title": "Research Fellow - (0.5 FTE)",
@@ -928,6 +943,11 @@
     "first_seen": "2026-09-14T13:25:24Z",
     "title": "Research Associate (Fixed Term)",
     "url": "https://www.jobs.ac.uk/job/DSX724/research-associate-fixed-term"
+  },
+  "719a32c15a4dcceb": {
+    "first_seen": "2026-12-16T17:39:15Z",
+    "title": "Research Fellow (Houlden Fellow)",
+    "url": "https://www.jobs.ac.uk/job/DTZ472/research-fellow-houlden-fellow"
   },
   "71ceab0baa76b410": {
     "first_seen": "2026-11-02T16:38:29Z",
@@ -998,6 +1018,11 @@
     "first_seen": "2026-11-17T16:31:33Z",
     "title": "Postdoctoral Research Fellow in Quantitative Political Science (Voter ID Project)",
     "url": "https://www.jobs.ac.uk/job/DTR279/postdoctoral-research-fellow-in-quantitative-political-science-voter-id-project"
+  },
+  "7c6140fc600bab14": {
+    "first_seen": "2026-12-16T17:39:15Z",
+    "title": "Research Assistant in Cancer Vaccine Epitope Discovery & Future mRNA Manufacturing",
+    "url": "https://www.jobs.ac.uk/job/DTZ132/research-assistant-in-cancer-vaccine-epitope-discovery-and-future-mrna-manufacturing"
   },
   "7ca063c32158e5bb": {
     "first_seen": "2026-12-04T15:26:49Z",
@@ -1504,6 +1529,11 @@
     "title": "Research Fellow in Timing and Positioning Systems",
     "url": "https://www.jobs.ac.uk/job/DTU105/research-fellow-in-timing-and-positioning-systems"
   },
+  "c18f16c022822cb2": {
+    "first_seen": "2026-12-16T17:39:15Z",
+    "title": "Postdoctoral Researcher: Multi-Omics and Statistical Genetics",
+    "url": "https://www.jobs.ac.uk/job/DTZ591/postdoctoral-researcher-multi-omics-and-statistical-genetics"
+  },
   "c278c251e1938985": {
     "first_seen": "2026-08-25T07:33:51Z",
     "title": "Postdoctoral Research Associate in Topological Machine Learning and Generative AI",
@@ -1759,6 +1789,11 @@
     "title": "Postdoctoral Research Scientist - Generative AI & Digital Twins",
     "url": "https://www.jobs.ac.uk/job/DTQ544/postdoctoral-research-scientist-generative-ai-and-digital-twins"
   },
+  "d8e670c8aca6d450": {
+    "first_seen": "2026-12-16T17:39:15Z",
+    "title": "Research Associate in Quantum Many-Body Physics, Tensor Networks and Quantum Computation (Fixed Term)",
+    "url": "https://www.jobs.ac.uk/job/DTZ572/research-associate-in-quantum-many-body-physics-tensor-networks-and-quantum-computation-fixed-term"
+  },
   "d9356727f702276f": {
     "first_seen": "2026-11-11T14:45:53Z",
     "title": "Postdoctoral Researcher in Comparative Area Studies with a focus on Africa",
@@ -1884,6 +1919,11 @@
     "title": "Research Assistant/associate in development of 4D image processing methods (Fixed Term)",
     "url": "https://www.jobs.ac.uk/job/DSV419/research-assistant-associate-in-development-of-4d-image-processing-methods-fixed-term"
   },
+  "e4ac469c80660cbb": {
+    "first_seen": "2026-12-16T17:39:15Z",
+    "title": "Research Fellow",
+    "url": "https://www.jobs.ac.uk/job/DTZ228/research-fellow"
+  },
   "e5544cbf15714f0a": {
     "first_seen": "2026-09-01T12:08:32Z",
     "title": "Research Associate for Machine Learning Modelling for Next-Level Fast Nonlinear Wave-Structure Interaction",
@@ -1953,6 +1993,11 @@
     "first_seen": "2026-10-27T12:47:49Z",
     "title": "Research Associate / Senior Research Associate in Ai-Driven Downscaling Of Environmental Variables For The Health Community",
     "url": "https://www.jobs.ac.uk/job/DTK485/research-associate-senior-research-associate-in-ai-driven-downscaling-of-environmental-variables-for-the-health-community"
+  },
+  "eb77450686582574": {
+    "first_seen": "2026-12-16T17:39:15Z",
+    "title": "Nuffield / Swiss National Science Foundation Research Officer in AI and Computational Social Science",
+    "url": "https://www.jobs.ac.uk/job/DTZ563/nuffield-swiss-national-science-foundation-research-officer-in-ai-and-computational-social-science"
   },
   "ed9e8597d51585bb": {
     "first_seen": "2026-09-28T14:36:07Z",
