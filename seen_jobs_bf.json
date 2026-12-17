@@ -109,11 +109,6 @@
     "title": "Postdoctoral Fellow (Frohlich Lab)",
     "url": "https://www.jobs.ac.uk/job/DSS396/postdoctoral-fellow-frohlich-lab"
   },
-  "0d31b87bbef6beb3": {
-    "first_seen": "2026-08-19T07:27:57Z",
-    "title": "Klesch Postdoctoral Fellowship in History of Art and Technology",
-    "url": "https://www.jobs.ac.uk/job/DSQ223/klesch-postdoctoral-fellowship-in-history-of-art-and-technology"
-  },
   "0d7fe1731362952e": {
     "first_seen": "2026-10-31T13:08:34Z",
     "title": "Research Assistant, TPI Global Climate Transition Centre (TPI Centre)",
@@ -324,11 +319,6 @@
     "title": "UM Postdoctoral Fellow in Institute of Applied Physics and Materials Engineering",
     "url": "https://www.jobs.ac.uk/job/DTU868/um-postdoctoral-fellow-in-institute-of-applied-physics-and-materials-engineering"
   },
-  "28fffa1cc35bc4af": {
-    "first_seen": "2026-08-19T07:27:57Z",
-    "title": "Postdoctoral Data Scientist",
-    "url": "https://www.jobs.ac.uk/job/DSQ463/postdoctoral-data-scientist"
-  },
   "291aece46b2c67ab": {
     "first_seen": "2026-11-17T16:31:33Z",
     "title": "Research Associate",
@@ -458,11 +448,6 @@
     "first_seen": "2026-11-12T15:38:55Z",
     "title": "Research Associate in Artificial Intelligence Fixed Term for 2 Years",
     "url": "https://www.jobs.ac.uk/job/DTQ015/research-associate-in-artificial-intelligence-fixed-term-for-2-years"
-  },
-  "35ec21c7e0dde0a1": {
-    "first_seen": "2026-08-19T07:27:57Z",
-    "title": "Senior Research Fellow (Statistical Analyst)",
-    "url": "https://www.jobs.ac.uk/job/DSQ183/senior-research-fellow-statistical-analyst"
   },
   "35fe81f0054562a2": {
     "first_seen": "2026-11-09T16:55:45Z",
@@ -654,11 +639,6 @@
     "title": "Senior Research Associate / Research Associate, AI for Environmental Resilience",
     "url": "https://www.jobs.ac.uk/job/DSY051/senior-research-associate-research-associate-ai-for-environmental-resilience"
   },
-  "4fa3e080af939ff5": {
-    "first_seen": "2026-08-19T07:27:57Z",
-    "title": "Research Associate in Digital Chemistry and Chemputation",
-    "url": "https://www.jobs.ac.uk/job/DSQ625/research-associate-in-digital-chemistry-and-chemputation"
-  },
   "5023514e8bcfec8a": {
     "first_seen": "2026-12-09T21:50:57Z",
     "title": "Research Fellow in Machine Learning for Data-Parallel Theorem Proving",
@@ -718,6 +698,11 @@
     "first_seen": "2026-12-16T02:41:48Z",
     "title": "KTP Postdoctoral Research Associate",
     "url": "https://www.jobs.ac.uk/job/DTZ179/ktp-postdoctoral-research-associate"
+  },
+  "56682d9e2b9470ae": {
+    "first_seen": "2026-12-17T13:52:08Z",
+    "title": "Postdoctoral Researcher in Agricultural Data Science (Full Time, Fixed Term until 30 April 2028)",
+    "url": "https://www.jobs.ac.uk/job/DTZ827/postdoctoral-researcher-in-agricultural-data-science-full-time-fixed-term-until-30-april-2028"
   },
   "57175b4a3b09f35a": {
     "first_seen": "2026-10-14T12:30:52Z",
@@ -1094,11 +1079,6 @@
     "title": "Research Assistant or Associate in Computational and Machine Learning Tools for Extreme Events in Engineering Fluid Flows",
     "url": "https://www.jobs.ac.uk/job/DTT787/research-assistant-or-associate-in-computational-and-machine-learning-tools-for-extreme-events-in-engineering-fluid-flows"
   },
-  "86175b4d416da42d": {
-    "first_seen": "2026-08-19T07:27:57Z",
-    "title": "CEREBRIS Research Associate (AI for Neurotechnology)",
-    "url": "https://www.jobs.ac.uk/job/DSQ480/cerebris-research-associate-ai-for-neurotechnology"
-  },
   "86f4a326e484ca9f": {
     "first_seen": "2026-11-12T15:38:55Z",
     "title": "Research Associate in Physics-Informed Machine Learning for Polymer Science",
@@ -1394,10 +1374,10 @@
     "title": "Teaching and Research Fellow in Character and Leadership (Flourishing Futures)",
     "url": "https://www.jobs.ac.uk/job/DTR288/teaching-and-research-fellow-in-character-and-leadership-flourishing-futures"
   },
-  "b2ac00046617bd76": {
-    "first_seen": "2026-08-19T07:27:57Z",
-    "title": "Two stipendiary Research Fellowship positions on the theme of Replication",
-    "url": "https://www.jobs.ac.uk/job/DSQ576/two-stipendiary-research-fellowship-positions-on-the-theme-of-replication"
+  "b1f1b64d1ae90f26": {
+    "first_seen": "2026-12-17T13:52:08Z",
+    "title": "Research Associate in Natural Language Processing",
+    "url": "https://www.jobs.ac.uk/job/DTZ894/research-associate-in-natural-language-processing"
   },
   "b31f5b9f25505b7c": {
     "first_seen": "2026-08-22T07:21:13Z",
@@ -1443,6 +1423,11 @@
     "first_seen": "2026-10-30T13:40:30Z",
     "title": "Postdoctoral Research Associate in Agentic AI for Cancer Care (Fixed Term)",
     "url": "https://www.jobs.ac.uk/job/DTL926/postdoctoral-research-associate-in-agentic-ai-for-cancer-care-fixed-term"
+  },
+  "b745840e211d8b1e": {
+    "first_seen": "2026-12-17T13:52:08Z",
+    "title": "Senior Postdoctoral Research Assistant and Data Scientist in Advanced Climate-Health Analytics",
+    "url": "https://www.jobs.ac.uk/job/DTZ837/senior-postdoctoral-research-assistant-and-data-scientist-in-advanced-climate-health-analytics"
   },
   "b7e1a33713052a30": {
     "first_seen": "2026-11-20T15:48:20Z",
@@ -2033,6 +2018,11 @@
     "first_seen": "2026-11-20T15:48:20Z",
     "title": "Postdoctoral Research Assistant in Machine Learning",
     "url": "https://www.jobs.ac.uk/job/DTS506/postdoctoral-research-assistant-in-machine-learning"
+  },
+  "f3096a4e8aa905f5": {
+    "first_seen": "2026-12-17T13:52:08Z",
+    "title": "Research Assistant (MSCA Doctoral Researcher, Explainable Multimodal AI for Capsule Endoscopy Report Generation)",
+    "url": "https://www.jobs.ac.uk/job/DTZ876/research-assistant-msca-doctoral-researcher-explainable-multimodal-ai-for-capsule-endoscopy-report-generation"
   },
   "f3b4fc4346db7914": {
     "first_seen": "2026-10-09T13:53:30Z",
