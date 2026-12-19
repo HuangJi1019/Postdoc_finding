@@ -564,6 +564,11 @@
     "title": "Research Associate (Fixed Term)",
     "url": "https://www.jobs.ac.uk/job/DSW755/research-associate-fixed-term"
   },
+  "40a9e9aa9aeed127": {
+    "first_seen": "2026-12-19T12:50:51Z",
+    "title": "Research Assistant - SAFER AI",
+    "url": "https://www.jobs.ac.uk/job/DUA367/research-assistant-safer-ai"
+  },
   "4212c0d0a249eab0": {
     "first_seen": "2026-10-16T11:57:40Z",
     "title": "Postdoctoral Research Associate (King-Smith Group)",
@@ -894,11 +899,6 @@
     "title": "Research Assistant (Fixed Term)",
     "url": "https://www.jobs.ac.uk/job/DTP396/research-assistant-fixed-term"
   },
-  "68e0ac28e471102b": {
-    "first_seen": "2026-08-21T07:33:05Z",
-    "title": "Research Fellow in Remote Sensing and AI",
-    "url": "https://www.jobs.ac.uk/job/DSR343/research-fellow-in-remote-sensing-and-ai"
-  },
   "691d78edaf0ee38a": {
     "first_seen": "2026-08-27T17:56:09Z",
     "title": "Research Assistant / Research Fellow (0.40 FTE)",
@@ -928,6 +928,11 @@
     "first_seen": "2026-12-10T23:37:03Z",
     "title": "Research Assistant/Associate (Project GROWT5)",
     "url": "https://www.jobs.ac.uk/job/DTX781/research-assistant-associate-project-growt5"
+  },
+  "704b7d5e29e13478": {
+    "first_seen": "2026-12-19T12:50:51Z",
+    "title": "Research Fellow in Applied Economics and Policy Evaluation",
+    "url": "https://www.jobs.ac.uk/job/DUA432/research-fellow-in-applied-economics-and-policy-evaluation"
   },
   "7096915da4a31e0d": {
     "first_seen": "2026-09-14T13:25:24Z",
@@ -1079,6 +1084,11 @@
     "title": "Research Fellow / Senior Research Fellow in Translational Genomic Informatics",
     "url": "https://www.jobs.ac.uk/job/DTW143/research-fellow-senior-research-fellow-in-translational-genomic-informatics"
   },
+  "841f5db339b677d7": {
+    "first_seen": "2026-12-19T12:50:51Z",
+    "title": "Research Assistant (Advanced Multimodal AI & Human - Robot Interaction)",
+    "url": "https://www.jobs.ac.uk/job/DUA377/research-assistant-advanced-multimodal-ai-and-human-robot-interaction"
+  },
   "8584e5b026d04353": {
     "first_seen": "2026-11-30T19:46:43Z",
     "title": "Research Assistant or Associate in Computational and Machine Learning Tools for Extreme Events in Engineering Fluid Flows",
@@ -1103,11 +1113,6 @@
     "first_seen": "2026-09-16T12:14:51Z",
     "title": "Postdoctoral Research Associate in Computational Modelling for Cardiovascular Digital Twins",
     "url": "https://www.jobs.ac.uk/job/DSY212/postdoctoral-research-associate-in-computational-modelling-for-cardiovascular-digital-twins"
-  },
-  "8baabf4e2e536bc1": {
-    "first_seen": "2026-08-21T07:33:05Z",
-    "title": "Research Fellow in Offshore Digital Twins",
-    "url": "https://www.jobs.ac.uk/job/DSR363/research-fellow-in-offshore-digital-twins"
   },
   "8c2abd2cefb7cb3b": {
     "first_seen": "2026-11-18T16:00:50Z",
@@ -1199,11 +1204,6 @@
     "title": "Research Associate in Physical Biology - Mitotic Mechanisms",
     "url": "https://www.jobs.ac.uk/job/DTH726/research-associate-in-physical-biology-mitotic-mechanisms"
   },
-  "99846a3979c945ed": {
-    "first_seen": "2026-08-21T07:33:05Z",
-    "title": "Research Fellow in Computational Approaches to Study mRNA Translation",
-    "url": "https://www.jobs.ac.uk/job/DSR187/research-fellow-in-computational-approaches-to-study-mrna-translation"
-  },
   "9a097051c18de456": {
     "first_seen": "2026-12-03T08:22:09Z",
     "title": "UM Postdoctoral Fellow in Faculty of Social Sciences",
@@ -1278,11 +1278,6 @@
     "first_seen": "2026-10-30T13:40:30Z",
     "title": "Research Fellow in Climate Simulation",
     "url": "https://www.jobs.ac.uk/job/DTL700/research-fellow-in-climate-simulation"
-  },
-  "9e9e6088e399abec": {
-    "first_seen": "2026-08-21T07:33:05Z",
-    "title": "Postdoc in Practical AI-based Reconstruction for High-throughput CT of Natural History Samples",
-    "url": "https://www.jobs.ac.uk/job/DSR175/postdoc-in-practical-ai-based-reconstruction-for-high-throughput-ct-of-natural-history-samples"
   },
   "9ec1197927c5466e": {
     "first_seen": "2026-10-24T11:41:20Z",
@@ -1939,11 +1934,6 @@
     "title": "Research Associate for Machine Learning Modelling for Next-Level Fast Nonlinear Wave-Structure Interaction",
     "url": "https://www.jobs.ac.uk/job/DSS101/research-associate-for-machine-learning-modelling-for-next-level-fast-nonlinear-wave-structure-interaction"
   },
-  "e55f6a0216872fa6": {
-    "first_seen": "2026-08-21T07:33:05Z",
-    "title": "Research Fellow (109857-0826)",
-    "url": "https://www.jobs.ac.uk/job/DSR193/research-fellow-109857-0826"
-  },
   "e5ddaf6b6636a3a3": {
     "first_seen": "2026-11-05T14:59:47Z",
     "title": "Postdoctoral Research Assistant in Machine Learning and Multimodal Clinical AI",
@@ -2013,6 +2003,11 @@
     "first_seen": "2026-09-28T14:36:07Z",
     "title": "Research Fellow",
     "url": "https://www.jobs.ac.uk/job/DTB903/research-fellow"
+  },
+  "ee595ad8f28832c9": {
+    "first_seen": "2026-12-19T12:50:51Z",
+    "title": "Research Assistant",
+    "url": "https://www.jobs.ac.uk/job/DUA429/research-assistant"
   },
   "eed4796044802f3f": {
     "first_seen": "2026-10-23T12:14:00Z",
